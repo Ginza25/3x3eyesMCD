@@ -59,7 +59,7 @@ Using the debug menu, you can warp to the relevant map using the decimal number 
 
 00MAP03.DAT Hong Kong
 * EV00006.DAT Hong Kong
-* EV00007.DAT Hong Kong (later)
+* EV00007.DAT Hong Kong after getting clues to Huang mansion in Yougekisha
 * EV00008.DAT Hong Kong (later)
 * EV00009.DAT Hong Kong (later)
 * EV0000A.DAT Hong Kong (later)
@@ -75,7 +75,7 @@ Using the debug menu, you can warp to the relevant map using the decimal number 
 
 00MAP04.DAT Kowloon
 * EV00012.DAT Kowloon
-* EV00013.DAT Kowloon (later)
+* EV00013.DAT Kowloon after getting clues to Huang mansion in Yougekisha
 * EV00014.DAT Kowloon (later)
 * EV00015.DAT Kowloon (later)
 * EV00016.DAT Kowloon (later)
@@ -96,6 +96,13 @@ Using the debug menu, you can warp to the relevant map using the decimal number 
 * EV00023.DAT Yougekisha (later)
 * EV00024.DAT Yougekisha (later)
 * EV00025.DAT Yougekisha (later)
+
+00MAP2C.DAT Kowloon dungeon
+* EV000AE.DAT
+* EV000AF.DAT
+* EV000B0.DAT
+* EV000B1.DAT
+* EV000B2.DAT
 
 00MAP82.DAT
 * EV00026.DAT Side Quest「獣になった少年」"The Boy Who Became a Beast"
