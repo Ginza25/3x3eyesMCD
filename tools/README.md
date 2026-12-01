@@ -7,7 +7,11 @@ This is a small tool which takes the "flagid" provided to a control code in the 
 
 # map3x3.c
 
-Generates PNG maps from the MAP data files. You can drag and drop MAP files on the executable, or use the command line. Several different overlays are produced.
+Generates PNG maps from the MAP data files. You can drag and drop MAP files on the executable, or use the command line. Several different overlays are produced. "Walk" map contains chest locations with contents. "Event" map contains events and warp points. As a bonus, you can see below MAP14 contains a secret Sonic the Hedgehog room, which can be accessed if you enter a warp within one of the buildings (needs the debug code to pass a wall).
+
+![Screenshot 1](00MAP10_walk.png?raw=true "Screenshot 1")
+![Screenshot 2](00MAP13_EV00063_events.png?raw=true "Screenshot 2")
+![Screenshot 3](00MAP14_EV00065_events.png?raw=true "Screenshot 3")
 
 # readopcodes.c
 
