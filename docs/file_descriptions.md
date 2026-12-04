@@ -521,12 +521,12 @@ Job table in _000PRG.DAT at $2FEB0 (8 entries of 10 bytes); titles and descripti
 
 | Job | Title | Map(s) | EV |
 |---|---|---|---|
-| 0 |「あなたしか見えない」 "I Can Only See You" | 80 | EV00005 |
-| 1 |「愛は山脈を越えて」 "Love Across the Mountains" | 83 | EV00031 |
-| 2 |「夢の狂宴‼ ああ、美女対決!?」 "A Feast of Dreams!! Ah, a Beauty Showdown!?" | 81 | EV00011 |
-| 3 |「獣になった少年」 "The Boy Who Became a Beast" | 82 | EV00026 |
-| 4 |「マカオが熱いとき」 "When Macau is Hot" | 84 | EV00039 |
-| 5 |「失われし憑魔の秘宝」 "The Lost Treasure of the Demonic Possession" | 85 | EV0003B |
+| 0 |「あなたしか見えない」 "I Can Only See You" | 0x80 (128 / "(8" in debug warp)| EV00005 |
+| 1 |「愛は山脈を越えて」 "Love Across the Mountains" | 0x83 (131 / ")1" in debug warp)| EV00031 |
+| 2 |「夢の狂宴‼ ああ、美女対決!?」 "A Feast of Dreams!! Ah, a Beauty Showdown!?" | 0x81 | EV00011 |
+| 3 |「獣になった少年」 "The Boy Who Became a Beast" | 0x82 (130 / ")0" in debug warp)| EV00026 |
+| 4 |「マカオが熱いとき」 "When Macau is Hot" | 0x84 (132 / ")2" in debug warp)| EV00039 |
+| 5 |「失われし憑魔の秘宝」 "The Lost Treasure of the Demonic Possession" | 0x85 | EV0003B |
 | 6 |「香港妖魔変」 "Hong Kong Demon Transformation" | 86, 87 | EV0003E, EV00041 |
 | 7 |「香港妖魔変２」 "Hong Kong Demon Transformation 2" | 89, 8A, 88 | EV00049, EV0004C, EV00043 |
 
