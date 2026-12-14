@@ -7,4 +7,4 @@ To get the Mirror of Madurai, you need to collect the following
 
 Then go to Pittori (ピトリ) village and go to the rightmost weapon shop building. Talk to the character furthest to the right, and you will get the Madurai Mirror. It increases all the stats to about 500.
 
-![Screenshot 1](madurai.png?raw=true "Screenshot 1")
+![Screenshot 1](../madurai.png?raw=true "Screenshot 1")
