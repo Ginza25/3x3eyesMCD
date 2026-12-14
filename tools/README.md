@@ -12,6 +12,8 @@ Generates PNG maps from the MAP data files. You can drag and drop MAP files on t
 ![Screenshot 1](00MAP10_walk.png?raw=true "Screenshot 1")
 ![Screenshot 2](00MAP13_EV00063_events.png?raw=true "Screenshot 2")
 ![Screenshot 3](00MAP14_EV00065_events.png?raw=true "Screenshot 3")
+![Screenshot 4](00MAP14_collision.png?raw=true "Screenshot 3")
+
 
 # readopcodes.c
 
